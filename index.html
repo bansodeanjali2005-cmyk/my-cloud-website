@@ -2,13 +2,12 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Docker App - Anjali</title>
-
+    <title>Anjali's Cloud Website</title>
     <style>
         body {
             margin: 0;
-            font-family: Arial, sans-serif;
-            background: linear-gradient(to right, #1e3c72, #2a5298);
+            font-family: Arial;
+            background: linear-gradient(to right, #ff7e5f, #feb47b);
             color: white;
             text-align: center;
         }
@@ -18,41 +17,33 @@
         }
 
         h1 {
-            font-size: 40px;
+            font-size: 45px;
         }
 
         p {
-            font-size: 18px;
+            font-size: 20px;
         }
 
-        .box {
-            background: rgba(255, 255, 255, 0.1);
+        .card {
+            background: rgba(0,0,0,0.2);
             padding: 20px;
-            margin: 30px auto;
+            margin: 20px auto;
             width: 60%;
             border-radius: 10px;
         }
 
-        .footer {
-            position: fixed;
-            bottom: 10px;
-            width: 100%;
-            font-size: 14px;
-            color: #ccc;
-        }
-
-        .btn {
-            background: #ff9800;
-            border: none;
+        button {
             padding: 10px 20px;
-            color: white;
             font-size: 16px;
+            background: white;
+            color: black;
+            border: none;
             border-radius: 5px;
             cursor: pointer;
         }
 
-        .btn:hover {
-            background: #e68900;
+        button:hover {
+            background: #ddd;
         }
     </style>
 </head>
@@ -60,30 +51,25 @@
 <body>
 
     <div class="container">
-        <h1>🚀 Welcome to My Docker App</h1>
-        <p>Deployed using Docker Containerization</p>
+        <h1>🌐 Welcome to My Cloud Website</h1>
+        <p>Hosted using GitHub Pages 🚀</p>
 
-        <div class="box">
-            <h2>👨‍💻 About This Project</h2>
-            <p>This application is running inside a Docker container using Nginx.</p>
-            <p>It demonstrates how containerization works in cloud environments.</p>
+        <div class="card">
+            <h2>👩‍💻 About Me</h2>
+            <p>Hello! I'm Anjali. This is my cloud-hosted website project.</p>
         </div>
 
-        <div class="box">
-            <h2>🛠 Technologies Used</h2>
-            <p>Docker | Nginx | HTML | CSS</p>
+        <div class="card">
+            <h2>🛠 Skills</h2>
+            <p>Docker | HTML | Networking | Cloud Basics</p>
         </div>
 
-        <button class="btn" onclick="showMessage()">Click Me</button>
-    </div>
-
-    <div class="footer">
-        Made by Anjali 🚀
+        <button onclick="showMessage()">Click Me</button>
     </div>
 
     <script>
         function showMessage() {
-            alert("Docker App is Running Successfully! 🎉");
+            alert("Website Hosted Successfully 🎉");
         }
     </script>
 

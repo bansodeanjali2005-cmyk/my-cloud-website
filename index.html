@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Docker App - Anjali</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #1e3c72, #2a5298);
+            color: white;
+            text-align: center;
+        }
+
+        .container {
+            margin-top: 100px;
+        }
+
+        h1 {
+            font-size: 40px;
+        }
+
+        p {
+            font-size: 18px;
+        }
+
+        .box {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            margin: 30px auto;
+            width: 60%;
+            border-radius: 10px;
+        }
+
+        .footer {
+            position: fixed;
+            bottom: 10px;
+            width: 100%;
+            font-size: 14px;
+            color: #ccc;
+        }
+
+        .btn {
+            background: #ff9800;
+            border: none;
+            padding: 10px 20px;
+            color: white;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #e68900;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>🚀 Welcome to My Docker App</h1>
+        <p>Deployed using Docker Containerization</p>
+
+        <div class="box">
+            <h2>👨‍💻 About This Project</h2>
+            <p>This application is running inside a Docker container using Nginx.</p>
+            <p>It demonstrates how containerization works in cloud environments.</p>
+        </div>
+
+        <div class="box">
+            <h2>🛠 Technologies Used</h2>
+            <p>Docker | Nginx | HTML | CSS</p>
+        </div>
+
+        <button class="btn" onclick="showMessage()">Click Me</button>
+    </div>
+
+    <div class="footer">
+        Made by Anjali 🚀
+    </div>
+
+    <script>
+        function showMessage() {
+            alert("Docker App is Running Successfully! 🎉");
+        }
+    </script>
+
+</body>
+</html>
